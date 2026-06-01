@@ -1,0 +1,62 @@
+{% extends "core/base.html" %}
+
+{% block title %}Список заказов{% endblock %}
+
+{% block content %}
+
+<h2 class="page-title">Список заказов</h2>
+
+{% if is_admin %}
+    <div class="top-actions">
+        <a class="button" href="{% url 'order_add' %}">Добавить заказ</a>
+    </div>
+{% endif %}
+
+<div class="order-list">
+    {% for order in orders %}
+        <div class="order-item">
+
+            <div class="order-info">
+                <p>
+                    <strong>Артикул заказа</strong>
+                    {{ order.article }}
+                </p>
+
+                <p>
+                    <strong>Статус заказа</strong>
+                    {{ order.status }}
+                </p>
+
+                <p>
+                    <strong>Адрес пункта выдачи</strong>
+                    {{ order.pickup_point }}
+                </p>
+
+                <p>
+                    <strong>Дата заказа</strong>
+                    {{ order.create_date }}
+                </p>
+
+                {% if is_admin %}
+                    <div class="inline-actions">
+                        <a href="{% url 'order_edit' order.id %}">Редактировать</a>
+                        <a href="{% url 'order_delete' order.id %}">Удалить</a>
+                    </div>
+                {% endif %}
+            </div>
+
+            <div class="order-delivery">
+                <strong>Дата доставки</strong>
+
+                <div>
+                    {{ order.delivery_date }}
+                </div>
+            </div>
+
+        </div>
+    {% empty %}
+        <p>Заказы не найдены</p>
+    {% endfor %}
+</div>
+
+{% endblock %}

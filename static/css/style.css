@@ -1,0 +1,286 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #000000;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #333333;
+    color: white;
+    padding: 12px 24px;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 18px;
+}
+
+.header-nav a,
+.header-user a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header-user {
+    text-align: right;
+}
+
+.fio {
+    font-weight: bold;
+}
+
+.role {
+    font-size: 13px;
+    color: #dddddd;
+}
+
+.container {
+    padding: 24px;
+}
+
+.page-title {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.top-actions {
+    margin-bottom: 14px;
+}
+
+.button,
+button {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #333333;
+    color: white;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.secondary {
+    background: #777777;
+}
+
+.danger {
+    background: #b00020;
+    color: white;
+}
+
+.message {
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #7cc67c;
+    background: #e6ffe6;
+}
+
+.message.error {
+    border: 1px solid #cc7777;
+    background: #ffe6e6;
+}
+
+.login-box {
+    max-width: 420px;
+    border: 3px solid #000000;
+    padding: 20px;
+    background: white;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.filter-panel {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+    padding: 10px;
+    border: 2px solid #000000;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 850px;
+}
+
+.filter-panel input,
+.filter-panel select {
+    padding: 8px;
+    border: 1px solid #777777;
+    box-sizing: border-box;
+    min-width: 0;
+    flex: 1;
+}
+
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.product-item {
+    display: grid;
+    grid-template-columns: 250px 1fr 150px;
+    border: 4px double #000000;
+    min-height: 170px;
+    background: white;
+}
+
+.product-photo {
+    border-right: 4px double #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+}
+
+.product-photo img {
+    max-width: 190px;
+    max-height: 135px;
+    object-fit: contain;
+}
+
+.product-info {
+    border-right: 4px double #000000;
+    padding: 10px 14px;
+    font-size: 15px;
+    line-height: 1.25;
+}
+
+.product-main-title {
+    margin-bottom: 6px;
+    font-size: 16px;
+}
+
+.product-info p {
+    margin: 3px 0;
+}
+
+.product-discount {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.discount-value {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.old-price {
+    color: red;
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.new-price {
+    color: black;
+    font-weight: bold;
+}
+
+.product-discount-more {
+    background: #2E8B57;
+}
+
+.product-empty {
+    background: #add8e6;
+}
+
+.product-discount-more .new-price,
+.product-empty .new-price {
+    color: black;
+}
+
+.inline-actions {
+    margin-top: 8px;
+}
+
+.inline-actions a {
+    display: inline-block;
+    margin-right: 12px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.product-discount-more .inline-actions a {
+    color: white;
+}
+
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.order-item {
+    display: grid;
+    grid-template-columns: 1fr 170px;
+    max-width: 850px;
+    border: 4px double #000000;
+    background: white;
+    min-height: 110px;
+}
+
+.order-info {
+    border-right: 4px double #000000;
+    padding: 10px 14px;
+    font-size: 15px;
+    line-height: 1.25;
+}
+
+.order-info p {
+    margin: 4px 0;
+}
+
+.order-info strong {
+    display: inline-block;
+    min-width: 180px;
+}
+
+.order-delivery {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    font-size: 15px;
+}
+
+.data-form {
+    max-width: 650px;
+    padding: 20px;
+    border: 3px solid #000000;
+    background: white;
+}
+
+.data-form p {
+    margin-bottom: 14px;
+}
+
+.data-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.data-form input,
+.data-form select,
+.data-form textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}

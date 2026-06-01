@@ -1,0 +1,37 @@
+{% extends "core/base.html" %}
+
+{% block title %}Вход{% endblock %}
+
+{% block content %}
+
+<div class="login-box">
+    <h2>Вход в систему</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        {% if form.errors %}
+            <div class="message error">
+                Неверный логин или пароль
+            </div>
+        {% endif %}
+
+        <p>
+            <label for="id_username">Логин</label>
+            {{ form.username }}
+        </p>
+
+        <p>
+            <label for="id_password">Пароль</label>
+            {{ form.password }}
+        </p>
+
+        <button type="submit">Войти</button>
+    </form>
+
+    <p>
+        <a href="{% url 'product_list' %}">Войти как гость</a>
+    </p>
+</div>
+
+{% endblock %}

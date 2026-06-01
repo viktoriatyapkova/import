@@ -1,0 +1,10 @@
+SELECT setval(
+    pg_get_serial_sequence('core_order', 'id'),
+    COALESCE((SELECT MAX(id) FROM core_order), 1),
+    true
+);
+
+
+ & "C:\Program Files\PostgreSQL\16\bin\pg_dump.exe" -U postgres -d postgres -f "C:\Users\Вика покажите класс\Desktop\itog\dump.sql"
+
+ 

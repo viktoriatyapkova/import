@@ -1,0 +1,24 @@
+{% extends "core/base.html" %}
+
+{% block title %}Форма товара{% endblock %}
+
+{% block content %}
+
+<h2>
+    {% if object %}
+        Редактирование товара
+    {% else %}
+        Добавление товара
+    {% endif %}
+</h2>
+
+<form method="post" enctype="multipart/form-data" class="data-form">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Сохранить</button>
+    <a class="button secondary" href="{% url 'product_list' %}">Назад</a>
+</form>
+
+{% endblock %}
